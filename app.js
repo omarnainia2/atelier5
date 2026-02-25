@@ -3,6 +3,10 @@ const mongoose = require('mongoose');
 
 const app = express();
 app.use(express.json());
+//Passage à ignorer dans l'atelier 5
+const cors = require('cors');
+app.use(cors()); // Autoriser toutes les origines 
+//Passage à ignorer dans l'atelier 5
 
 // ── Connexion à MongoDB Atlas ─────────────────────────────
 //const MONGODB_URI = 'mongodb+srv://omarnainia2:m1n3S2EpDfDBMKCp@cluster0.2gnkw.mongodb.net/atelier4';
